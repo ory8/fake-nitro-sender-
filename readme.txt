@@ -1,0 +1,1 @@
+in visual studio code open terminal and paste python discord.py and click enter and it will show the persons username click enter again and it will send 
