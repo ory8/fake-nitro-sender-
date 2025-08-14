@@ -3,19 +3,16 @@ import json
 import requests
 from datetime import datetime
 
-webhook_url = "https://discord.com/api/webhooks/1405375990204600360/YcDFxfXD6Ejw11wTVv8UoDC5Zl0G3_-hZ1olqgqEcjASIagSbNbzyQjPbhC4rBuAX-qs"  # Replace with your Discord webhook URL
-username = input("@ory_x")  # Input the username to mention
+webhook_url = "your web hook" 
+username = input("replace username with targets ")  
 
-# Find user ID based on username (this is a simplified approach; in practice, you may need a bot to resolve this)
-# For this example, assume the username is exact and prepend with <@USER_ID> for mention
-# Replace with actual user ID or improve with a bot to fetch ID
-user_id = "1402479026228039730"  # Replace with the target user's ID
+user_id = "replace with targets"  
 mention = f"<@{user_id}>"
 
-current_time = datetime.now().strftime("%I:%M %p %Z on %B %d, %Y")  # e.g., 08:30 PM PDT on August 13, 2025
+current_time = datetime.now().strftime("%I:%M %p %Z on %B %d, %Y") 
 
 data = {
-    "content": mention,  # This will ping the user and trigger a notification
+    "content": mention, 
     "embeds": [
         {
             "title": "You've been gifted a subscription!",
@@ -30,7 +27,7 @@ data = {
                     "inline": False
                 }
             ],
-            "timestamp": datetime.utcnow().isoformat() + "Z"  # Adds timestamp to the embed
+            "timestamp": datetime.utcnow().isoformat() + "Z" 
         }
     ]
 }
